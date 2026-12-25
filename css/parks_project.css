@@ -1,0 +1,347 @@
+
+/* ========================================
+   PARKS PROJECT - CASE STUDY
+======================================== */
+
+
+/* ========================================
+   CONTEXT
+======================================== */
+
+.context-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-block-end: 2rem;
+}
+
+.context-item {
+  min-width: 0;
+}
+
+.context-item p {
+  margin: 0;
+}
+
+.parks-feature-image {
+  width: 100%;
+  max-width: 34rem;
+  margin: 1.5rem auto 0;
+}
+
+.context-feature-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+
+/* ========================================
+   INSIGHT / STRATEGY
+======================================== */
+
+.parks-copy-section p + p {
+  margin-top: 0.85rem;
+}
+
+.strategy-lead {
+  margin-bottom: 0.6rem;
+}
+
+
+/* ========================================
+   CAMPAIGN INTRO
+======================================== */
+
+.parks-campaign-section > .campaign-intro {
+  margin-bottom: 2rem;
+}
+
+.campaign-step {
+  margin-top: 2.5rem;
+}
+
+.campaign-step > p {
+  margin-bottom: 2rem;
+}
+
+
+/* ========================================
+   CAMPAIGN IMAGES
+======================================== */
+
+.campaign-media-grid,
+.community-grid,
+.impact-media-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.scene-media-grid {
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+}
+
+.campaign-image {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+.campaign-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ========================================
+   HORIZONTAL CAROUSELS
+======================================== */
+
+.image-carousel {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(72%, 1fr);
+  gap: 1.5rem;
+
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding-block: 0.15rem 0.75rem;
+
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 0.1rem;
+
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+.carousel-image {
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.image-carousel img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.carousel-hint {
+  margin-block: 0.25rem 0 !important;
+  font-size: 0.82em;
+  opacity: 0.7;
+}
+
+
+/* ========================================
+   COMMUNITY REACTIONS
+======================================== */
+
+.community-grid {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+
+/* ========================================
+   REVEAL & FUNDING WEBSITE
+======================================== */
+
+
+.reveal-website-image {
+  width: 100%;
+  max-width: 40rem;
+  margin: 1rem auto 1.5rem;
+}
+
+/* ========================================
+   TURN ENGAGEMENT INTO ACTION
+======================================== */
+
+.reward-image {
+  width: 100%;
+  max-width: 40rem;
+  margin: 1rem auto 1.5rem;
+}
+
+.merchandise-carousel {
+  margin-top: 0.75rem;
+}
+
+
+/* ========================================
+   IMPACT
+======================================== */
+
+.impact-media-grid {
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  margin-top: 1.25rem;
+}
+
+.parks-impact-section > p:nth-of-type(2) {
+  margin-block-end: 2rem;
+}
+
+
+
+/* ========================================
+   PARKS PROJECT - MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+  /* ========================================
+     CONTEXT
+  ======================================== */
+
+  .context-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-block-end: 1.5rem;
+  }
+
+  .parks-feature-image {
+    max-width: 100%;
+    margin-top: 1.25rem;
+  }
+
+
+  /* ========================================
+     INSIGHT / STRATEGY
+  ======================================== */
+
+  .parks-copy-section p + p {
+    margin-top: 0.75rem;
+  }
+
+
+  /* ========================================
+     CAMPAIGN INTRO
+  ======================================== */
+
+  .parks-campaign-section > .campaign-intro {
+    margin-bottom: 1.5rem;
+  }
+
+  .campaign-step {
+    margin-top: 2rem;
+  }
+
+  .campaign-step > p {
+    margin-bottom: 1.5rem;
+  }
+
+
+  /* ========================================
+     CAMPAIGN IMAGES
+  ======================================== */
+
+  .scene-media-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .campaign-media-grid,
+  .community-grid,
+  .impact-media-grid {
+    gap: 1.25rem;
+  }
+
+
+  /* ========================================
+     HORIZONTAL CAROUSELS
+  ======================================== */
+
+  .image-carousel {
+    grid-auto-columns: minmax(82%, 1fr);
+    gap: 1rem;
+    padding-block: 0.15rem 0.75rem;
+  }
+
+  .carousel-hint {
+    font-size: 0.8em;
+  }
+
+
+  /* ========================================
+     COMMUNITY REACTIONS
+  ======================================== */
+
+  .community-grid {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+
+  /* ========================================
+     REVEAL & FUNDING WEBSITE
+  ======================================== */
+
+  .reveal-website-image {
+    max-width: 100%;
+    margin-block: 1rem 1.25rem;
+  }
+
+
+  /* ========================================
+     TURN ENGAGEMENT INTO ACTION
+  ======================================== */
+
+  .reward-image {
+    max-width: 100%;
+    margin-block: 1rem 1.25rem;
+  }
+
+  .merchandise-carousel {
+    margin-top: 0.5rem;
+  }
+
+
+  /* ========================================
+     IMPACT
+  ======================================== */
+
+  .impact-media-grid {
+    grid-template-columns: 1fr;
+    margin-top: 1rem;
+  }
+
+  .parks-impact-section > p:nth-of-type(2) {
+    margin-block-end: 1.5rem;
+  }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+
+  /* Context */
+  .context-grid {
+    gap: 1.25rem;
+  }
+
+  /* Campaign */
+  .campaign-step {
+    margin-top: 1.75rem;
+  }
+
+  /* Carousels */
+  .image-carousel {
+    grid-auto-columns: 90%;
+    gap: 0.85rem;
+  }
+
+  /* Image spacing */
+  .campaign-media-grid,
+  .community-grid,
+  .impact-media-grid {
+    gap: 1rem;
+  }
+
+}

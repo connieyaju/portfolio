@@ -1,0 +1,255 @@
+
+/* ========================================
+   SAXBYS CASE STUDY
+======================================== */
+
+
+/* ========================================
+   CONTEXT
+======================================== */
+
+.context-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+
+/* ========================================
+   BRAND READING
+======================================== */
+
+.brand-reading-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 5rem;
+
+  margin-top: 2rem;
+}
+
+.brand-reading-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.brand-reading-image {
+  width: 100%;
+  margin: 0;
+}
+
+.brand-reading-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+
+/* ========================================
+   OBSERVATION
+======================================== */
+
+.observation-intro {
+  margin-bottom: 2rem;
+}
+
+.observation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3rem;
+  row-gap: 2rem;
+}
+
+.observation-item {
+  min-width: 0;
+}
+
+.observation-item ul {
+  padding-left: 1.2rem;
+}
+
+.observation-item li {
+  margin-bottom: 0.5rem;
+}
+
+
+/* ========================================
+   INSIGHT
+======================================== */
+
+.insight-section > p {
+  margin-bottom: 2rem;
+}
+
+.campaign-image {
+  width: 100%;
+  margin: 0;
+}
+
+.campaign-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ========================================
+   CREATIVE DIRECTION
+======================================== */
+
+.creative-direction-section > p:first-of-type {
+  margin-bottom: 0.75rem;
+}
+
+
+/* ========================================
+   STRATEGY DELIVERABLES
+======================================== */
+
+.strategy-deliverables-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.strategy-deliverables-section .section-heading {
+  margin-bottom: 0;
+}
+
+.strategy-deliverables-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3rem;
+  row-gap: 2rem;
+}
+
+.deliverable-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+
+
+
+/* ========================================
+   SAXBYS - MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+  /* ========================================
+     CONTEXT
+  ======================================== */
+
+  .context-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+
+  /* ========================================
+     BRAND READING
+  ======================================== */
+
+  .brand-reading-content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+
+  .brand-reading-copy {
+    gap: 0.75rem;
+  }
+
+  .brand-reading-image {
+    width: 100%;
+  }
+
+
+  /* ========================================
+     OBSERVATION
+  ======================================== */
+
+  .observation-intro {
+    margin-bottom: 1.5rem;
+  }
+
+  .observation-grid {
+    grid-template-columns: 1fr;
+    row-gap: 1.5rem;
+  }
+
+  .observation-item ul {
+    padding-left: 1.25rem;
+  }
+
+
+  /* ========================================
+     INSIGHT
+  ======================================== */
+
+  .insight-section > p {
+    margin-bottom: 1.5rem;
+  }
+
+  .campaign-image {
+    width: 100%;
+  }
+
+
+  /* ========================================
+     CREATIVE DIRECTION
+  ======================================== */
+
+  .creative-direction-section > p:first-of-type {
+    margin-bottom: 0.75rem;
+  }
+
+
+  /* ========================================
+     STRATEGY DELIVERABLES
+  ======================================== */
+
+  .strategy-deliverables-section {
+    gap: 1.5rem;
+  }
+
+  .strategy-deliverables-grid {
+    grid-template-columns: 1fr;
+    row-gap: 1.5rem;
+  }
+
+  .deliverable-item {
+    gap: 0.4rem;
+  }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+
+  .context-grid {
+    gap: 1.25rem;
+  }
+
+  .brand-reading-content {
+    gap: 1.25rem; 
+  }
+
+  .observation-grid {
+    row-gap: 1.25rem;
+  }
+
+  .strategy-deliverables-grid {
+    row-gap: 1.25rem;
+  }
+
+}

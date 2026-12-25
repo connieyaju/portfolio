@@ -1,0 +1,354 @@
+
+/* ========================================
+   SAXBYS ACTIVATION PLAYBOOK
+======================================== */
+
+
+/* ========================================
+   KEY OBJECTIVES
+======================================== */
+
+.objectives-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3rem;
+  row-gap: 1.75rem;
+}
+
+.objective-item {
+  min-width: 0;
+}
+
+.key-message-item {
+  grid-column: 1 / -1;
+}
+
+
+/* ========================================
+   TARGET AUDIENCE
+======================================== */
+
+.audience-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3rem;
+  row-gap: 1.75rem;
+}
+
+.audience-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.75rem 3rem;
+}
+
+
+
+/* ========================================
+   ACTIVATIONS OVERVIEW
+======================================== */
+
+.activations-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3rem;
+  row-gap: 2.5rem;
+}
+
+.activation-item {
+  min-width: 0;
+}
+
+.activation-item .subsection-heading {
+  margin-bottom: 0.75rem;
+}
+
+
+/* ========================================
+   ACTIVATION SAMPLE
+======================================== */
+
+.activation-sample-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.sample-overview,
+.sample-detail-item,
+.brand-integration,
+.logistics-section {
+  min-width: 0;
+}
+
+
+/* ========================================
+   LOCATION / HOW IT WORKS / BRAND INTEGRATION
+======================================== */
+
+.sample-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3rem;
+  row-gap: 1.75rem;
+}
+
+
+/* ========================================
+   BRAND INTEGRATION
+======================================== */
+
+.brand-integration ul {
+  padding-left: 1.2rem;
+}
+
+.brand-integration li {
+  margin-bottom: 0.5rem;
+}
+
+
+/* ========================================
+   LOGISTICS
+======================================== */
+
+.logistics-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.logistics-step {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.logistics-step p {
+  margin: 0;
+}
+
+.logistics-step .step-label {
+  font-weight: 600;
+}
+
+.logistics-image {
+  width: 100%;
+  margin: 1rem auto 0;
+}
+
+.logistics-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ========================================
+   STEP 1: LIBRARY POSTER
+======================================== */
+
+.poster-image {
+  max-width: 28rem;
+}
+
+
+/* ========================================
+   STEP 2: MOBILE SCREENS
+======================================== */
+
+.logistics-image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 1rem;
+
+  max-width: 48rem;
+  width: 100%;
+  margin: 1rem auto 0;
+}
+
+.logistics-image-grid .logistics-image {
+  width: 100%;
+  margin: 0;
+}
+
+
+/* ========================================
+   STEP 3: RESET RECEIPT
+======================================== */
+
+.receipt-image {
+  max-width: 15rem;
+}
+
+
+/* ========================================
+   STEP 4: ACTIVATION PACKAGING
+======================================== */
+
+.packaging-image {
+  max-width: 15rem;
+}
+
+
+
+
+
+
+/* ========================================
+   SAXBYS ACTIVATION PLAYBOOK
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+  /* ========================================
+     KEY OBJECTIVES
+  ======================================== */
+
+  .objectives-grid {
+    grid-template-columns: 1fr;
+    row-gap: 1.5rem;
+  }
+
+  .key-message-item {
+    grid-column: auto;
+  }
+
+
+  /* ========================================
+     TARGET AUDIENCE
+  ======================================== */
+
+  .audience-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+
+  /* ========================================
+     ACTIVATIONS OVERVIEW
+  ======================================== */
+
+  .activations-grid {
+    grid-template-columns: 1fr;
+    row-gap: 2rem;
+  }
+
+  .activation-item .subsection-heading {
+    margin-bottom: 0.5rem;
+  }
+
+
+  /* ========================================
+     ACTIVATION SAMPLE
+  ======================================== */
+
+  .activation-sample-section {
+    gap: 1.5rem;
+  }
+
+
+  /* ========================================
+     SAMPLE DETAILS
+  ======================================== */
+
+  .sample-details-grid {
+    grid-template-columns: 1fr;
+    row-gap: 1.5rem;
+  }
+
+
+  /* ========================================
+     BRAND INTEGRATION
+  ======================================== */
+
+  .brand-integration ul {
+    padding-left: 1.25rem;
+  }
+
+
+  /* ========================================
+     LOGISTICS
+  ======================================== */
+
+  .logistics-section {
+    gap: 1.25rem;
+  }
+
+  .logistics-step {
+    gap: 0.5rem;
+  }
+
+  .logistics-image {
+    margin-top: 0.75rem;
+  }
+
+
+  /* ========================================
+     STEP 1: LIBRARY POSTER
+  ======================================== */
+
+  .poster-image {
+    max-width: min(100%, 28rem);
+  }
+
+
+  /* ========================================
+     STEP 2: MOBILE SCREENS
+  ======================================== */
+
+  .logistics-image-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    max-width: 100%;
+  }
+
+
+  /* ========================================
+     STEP 3: RESET RECEIPT
+  ======================================== */
+
+  .receipt-image {
+    max-width: min(100%, 15rem);
+  }
+
+
+  /* ========================================
+     STEP 4: ACTIVATION PACKAGING
+  ======================================== */
+
+  .packaging-image {
+    max-width: min(100%, 15rem);
+  }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+
+  .objectives-grid,
+  .audience-grid {
+    row-gap: 1.25rem;
+  }
+
+  .activations-grid {
+    row-gap: 1.5rem;
+  }
+
+  .sample-details-grid {
+    row-gap: 1.25rem;
+  }
+
+  /* Three mobile screens in one column */
+  .logistics-image-grid {
+    grid-template-columns: 1fr;
+    max-width: 22rem;
+    gap: 1.25rem;
+  }
+
+}

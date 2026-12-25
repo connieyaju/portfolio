@@ -1,0 +1,105 @@
+
+/* ========================================
+   ASTERIA - CASE STUDY
+======================================== */
+
+
+/* ----------------------------------------
+   DELIVERABLES GRID
+---------------------------------------- */
+
+.asteria-deliverables {
+  margin-top: 2rem;
+}
+
+.deliverables-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 3rem);
+  align-items: start;
+}
+
+.deliverables-column {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.deliverable-item {
+  min-width: 0;
+}
+
+
+/* ----------------------------------------
+   DELIVERABLE HEADINGS
+---------------------------------------- */
+
+.deliverable-item .subsection-heading {
+  margin-bottom: 1rem;
+}
+
+
+/* ----------------------------------------
+   DELIVERABLE IMAGES
+---------------------------------------- */
+
+.deliverable-media-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.asteria-deliverables .case-image {
+  width: 100%;
+  margin: 0;
+}
+
+.asteria-deliverables .case-image img,
+.asteria-deliverables .case-image video {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+
+/* ----------------------------------------
+   BRAND GUIDELINE
+---------------------------------------- */
+
+.brand-guideline-image img {
+  width: 100%;
+}
+
+
+/* ----------------------------------------
+   LOGO MOTION
+---------------------------------------- */
+
+.logo-motion-image video {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+
+/* ----------------------------------------
+   RESPONSIVE
+---------------------------------------- */
+
+@media (max-width: 768px) {
+
+  .deliverables-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .deliverables-column {
+    gap: 2rem;
+  }
+
+  .asteria-case-study .brand-direction-section {
+    margin-bottom: 2rem;
+  }
+
+}

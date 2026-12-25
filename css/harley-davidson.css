@@ -1,0 +1,133 @@
+/* ========================================
+   HARLEY-DAVIDSON - LAYOUT
+======================================== */
+
+/* Context */
+.context-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5vw;
+}
+
+/* Observation */
+.observation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 5vw;
+}
+
+/* Young Rider Image */
+.young-rider-image {
+  width: 65%;
+  margin: 4vw auto 0;
+}
+
+/* Ambassador Strategy */
+.ambassador-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 5vw;
+}
+
+.ambassador-heading::after {
+  content: "";
+  display: inline-block;
+  flex: 0 0 auto;
+
+  width: clamp(5rem, 10vw, 8rem);
+  aspect-ratio: 2.5 / 1;
+
+  background-image: url("../images/harley_visual/riding_aca_hd.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  transform: rotate(-9deg);
+}
+
+
+
+
+
+/* ========================================
+   HARLEY-DAVIDSON - MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+  /* ========================================
+     CONTEXT
+  ======================================== */
+
+  .context-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+
+  /* ========================================
+     OBSERVATION
+  ======================================== */
+
+  .observation-grid {
+    grid-template-columns: 1fr;
+    column-gap: 0;
+    row-gap: 1.5rem;
+  }
+
+
+  /* ========================================
+     YOUNG RIDER IMAGE
+  ======================================== */
+
+  .young-rider-image {
+    width: 100%;
+    margin-top: 1.5rem;
+  }
+
+
+  /* ========================================
+     AMBASSADOR STRATEGY
+  ======================================== */
+
+  .ambassador-content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+
+  /* ========================================
+     AMBASSADOR HEADING DECORATION
+  ======================================== */
+
+  .ambassador-heading::after {
+    width: clamp(4rem, 18vw, 6rem);
+  }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+
+  .context-grid {
+    gap: 1.25rem;
+  }
+
+  .observation-grid {
+    row-gap: 1.25rem;
+  }
+
+  .ambassador-content {
+    gap: 1.25rem;
+  }
+
+  .ambassador-heading::after {
+    width: 4rem;
+  }
+
+}
